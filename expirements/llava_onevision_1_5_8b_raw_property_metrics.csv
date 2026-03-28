@@ -1,0 +1,11 @@
+property,group,value_type,pred_yes_count,pred_no_count,pred_yes_pct,coverage_pct,gt_known_count,extracted_when_gt_known,missed_when_gt_known,coverage_on_gt_known_pct,accuracy_pct,macro_f1_pct,selective_accuracy_pct,exact_match_on_gt_known_pct
+intrinsic.main_material,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,50.0,12.75,50.0,50.0
+intrinsic.transparency_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,90.0,31.58,90.0,90.0
+intrinsic.glossiness_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,40.0,21.88,40.0,40.0
+intrinsic.surface_roughness_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,40.0,14.53,40.0,40.0
+intrinsic.shape_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,45.0,8.18,45.0,45.0
+intrinsic.rigidity_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,80.0,36.16,80.0,80.0
+intrinsic.friction_class,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,55.0,18.97,55.0,55.0
+intrinsic.metallic_appearance,intrinsic,boolean,20,0,100.0,100.0,20,20,0,100.0,75.0,64.16,75.0,75.0
+intrinsic.state_of_matter,intrinsic,categorical,20,0,100.0,100.0,20,20,0,100.0,100.0,14.29,100.0,100.0
+affordance.breakable,affordance,boolean,20,0,100.0,100.0,20,20,0,100.0,95.0,91.34,95.0,95.0
